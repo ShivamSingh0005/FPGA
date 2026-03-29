@@ -1,0 +1,7 @@
+// fc1 biases
+// Shape: (32,)
+// Total values: 32
+// Q3.4 format (8-bit signed)
+
+   0    0    0    0    0    0    0    0    0    0    0    0    0    0    0    0
+   0    0    0    0    0    0    0    0    0    0    0    0    0    0    0    0

@@ -1,0 +1,6 @@
+// conv1 biases
+// Shape: (16,)
+// Total values: 16
+// Q3.4 format (8-bit signed)
+
+   1    0    0    1    1    1    1    1    0    1    0    1    1    1    1    1

@@ -1,0 +1,81 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.log
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# TensorFlow/Keras
+*.h5
+*.hdf5
+
+# Data files (large)
+data/*.npy
+data/*.csv
+
+# Keep small files
+!data/*.png
+!data/*.txt
+
+# Model files (large)
+models/*.h5
+models/*.pb
+models/*.ckpt
+
+# Verilog simulation
+*.vvp
+*.vcd
+*.out
+*.log
+
+# Vivado
+vivado_project/
+.Xil/
+*.jou
+*.log
+*.str
+*.zip
+*.bit
+*.bin
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Temporary files
+*.tmp
+*.bak
+*.backup

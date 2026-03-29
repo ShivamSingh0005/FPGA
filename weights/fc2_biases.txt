@@ -1,0 +1,6 @@
+// fc2 biases
+// Shape: (4,)
+// Total values: 4
+// Q3.4 format (8-bit signed)
+
+   0    0    0    0 
